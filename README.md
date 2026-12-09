@@ -1,16 +1,13 @@
-## Hi there 👋
+Ahmet Seha
+Software Engineer & Independent Developer based in Türkiye.
 
-<!--
-**ahmetseha/ahmetseha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software, developer tools, games and interactive experiments.
 
-Here are some ideas to get you started:
+Currently exploring AI-native development, WebGPU and new ways of building digital products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects & Studios
+- Seha Studio — Software & developer tools
+- Seha Games — Independent game development
+- Seha Art — Digital art & design
+
+Website · Medium
